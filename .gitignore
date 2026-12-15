@@ -1,0 +1,15 @@
+# Зависимости
+node_modules/
+
+# Сборка и кэш TypeScript
+dist/
+build/
+*.tsbuildinfo
+
+# Переменные окружения и логи
+.env*
+!.env.example
+*.log
+
+# Системные и редакторские файлы
+.DS_Store
